@@ -1,0 +1,92 @@
+/* Container for the whole page */
+.transaction-page {
+  padding: 2rem 5%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* 1. The Form Design */
+.transaction-form {
+  display: flex;
+  gap: 12px;
+  background-color: var(--bg-card);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 40px;
+  align-items: center;
+}
+
+/* Styling Inputs & Selects */
+.transaction-form input, 
+.transaction-form select {
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  padding: 12px;
+  border-radius: 8px;
+  flex: 1; /* Makes them grow to fill space */
+  outline: none;
+}
+
+.transaction-form input:focus {
+  border-color: var(--color-accent);
+}
+
+/* 2. Toggle Buttons (Income/Expense) */
+.transaction-form button[type="button"] {
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.active-income {
+  background-color: rgba(76, 175, 80, 0.2) !important;
+  color: var(--color-income) !important;
+  border-color: var(--color-income) !important;
+}
+
+.active-expense {
+  background-color: rgba(244, 67, 54, 0.2) !important;
+  color: var(--color-expense) !important;
+  border-color: var(--color-expense) !important;
+}
+
+/* 3. The Submit Button */
+button[type="submit"] {
+  background-color: var(--color-accent);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* 4. The History List */
+.transaction-list h3 {
+  margin-bottom: 20px;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--bg-card);
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  border-left: 5px solid transparent; /* We will color this based on type */
+}
+
+/* Logic: Red border for expense, Green for income */
+.transaction-item:has(.money-minus) { border-left-color: var(--color-expense); }
+.transaction-item:has(.money-plus) { border-left-color: var(--color-income); }
+
+.money-plus { color: var(--color-income); font-weight: bold; }
+.money-minus { color: var(--color-expense); font-weight: bold; }
