@@ -1,0 +1,57 @@
+:root {
+  /* Backgrounds - The "Layering" Logic */
+  --bg-main: #121212;       /* Deepest layer (The floor) */
+  --bg-card: #1e1e1e;       /* Second layer (The cards) */
+  --bg-input: #252525;      /* Third layer (Inputs/Buttons) */
+
+  /* Primary Colors - For your Analytics */
+  --color-income: #4caf50;  /* Success Green */
+  --color-expense: #f44336; /* Danger Red */
+  --color-accent: #007bff;  /* Brand Blue */
+
+  /* Text - High vs Low Emphasis */
+  --text-primary: #ffffff;  /* Headlines */
+  --text-secondary: #b3b3b3;/* Descriptions/Labels */
+  
+  /* Borders & Shadows */
+  --border-subtle: #333333;
+  --shadow-dark: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif; /* A clean, modern font */
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* Scrollbar styling for Dark Mode */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 10px;
+}
+
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: var(--shadow-dark);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  border-color: var(--color-accent); /* Subtle glow on hover */
+}
