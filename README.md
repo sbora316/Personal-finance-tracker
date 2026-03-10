@@ -1,10 +1,10 @@
 # React + Vite
 
-# 📊 Shweta's Personal Finance Tracker
+#  Shweta's Personal Finance Tracker
 
 A modern, dark-themed **Personal Finance Dashboard** built with React. This application allows users to track their income and expenses, visualize spending habits through interactive charts, and manage their financial data locally.
 
-## 🚀 Features
+## Features
 
 - **Real-time Dashboard**: View total balance, total income, and total expenses at a glance.
 - **Visual Analytics**: Interactive Pie, Bar, and Line charts powered by **Recharts** to analyze spending categories and trends.
@@ -13,7 +13,7 @@ A modern, dark-themed **Personal Finance Dashboard** built with React. This appl
 - **Persistent Storage**: Uses **LocalStorage** to ensure your financial data is saved even after a page refresh.
 - **Dark Mode UI**: A premium, high-contrast dark theme with a glassmorphism navigation bar.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend**: React.js
 - **Routing**: React Router DOM
